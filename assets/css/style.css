@@ -270,7 +270,7 @@ button { cursor: pointer; }
 .hero__decor--2 { width: 520px; height: 520px; bottom: -240px; inset-inline-end: -160px; background: radial-gradient(closest-side, rgba(22, 63, 53, .16), transparent 72%); }
 .hero__inner { display: grid; grid-template-columns: 1.04fr .96fr; gap: clamp(28px, 5vw, 72px); align-items: center; position: relative; }
 .hero__title { font-size: clamp(2rem, 4.2vw, 3.5rem); font-weight: 800; line-height: 1.5; letter-spacing: -.5px; margin-bottom: 18px; }
-.hero__title span { color: var(--orange-dark); background: linear-gradient(transparent 70%, rgba(242, 179, 61, .5) 0); border-radius: 4px; padding-inline: 3px; }
+.hero__title span { display: inline-block; color: var(--orange-dark); background: #fff7ea; border: 2px solid var(--orange-dark); border-radius: 18px; padding: 0 16px 2px; box-shadow: 5px 5px 0 rgba(242, 179, 61, .55); transform: rotate(-2deg); }
 .hero__text { font-size: clamp(15px, 1.35vw, 17px); color: var(--muted); max-width: 570px; margin-bottom: 28px; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 34px; }
 .hero__stats { display: flex; flex-wrap: wrap; gap: 16px clamp(20px, 3vw, 44px); padding-top: 22px; border-top: 1px dashed rgba(22, 63, 53, .22); }
